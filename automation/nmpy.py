@@ -144,10 +144,15 @@ import pandas as pd
 # result = pd.merge(df_emp, df_sal, on='emp_id')
 # print(result)
 
-x = 0.1 + 0.2
-y = 0.3
+# x = 0.1 + 0.2
+# y = 0.3
 
 # assert x == y
-assert np.allclose(x,y)
-print(x)
+# assert np.allclose(x,y)
+# print(x)
 # 0.256    0011111111010000011000100100110111010010111100011010100111111100
+
+# from decimal import Decimal
+#
+# assert Decimal('0.1') + Decimal('0.2') == Decimal('0.3')
+# print("OK")
